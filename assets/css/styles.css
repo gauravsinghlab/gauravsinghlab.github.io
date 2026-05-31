@@ -506,13 +506,17 @@ a:hover {
   overflow: hidden;
 }
 
+.home-hero-media {
+  position: relative;
+}
+
 .home-hero img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-.home-hero::after {
+.home-hero-media::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -523,26 +527,23 @@ a:hover {
 
 .home-hero-overlay {
   position: absolute;
-  top: 30%;
-  left: 50%;
-  bottom: auto;
+  top: clamp(1.25rem, 5vw, 3rem);
+  left: clamp(1.25rem, 5vw, 3rem);
   z-index: 1;
-  width: min(54%, 500px);
-  padding: 1rem 1.1rem;
+  width: min(46ch, calc(100% - 2.5rem));
+  padding: clamp(0.9rem, 2vw, 1.15rem);
   display: flex;
   flex-direction: column;
-  gap: 0.18rem;
-  overflow: auto;
+  gap: 0.3rem;
   background: rgba(0, 0, 0, 0.68);
   font-family: "Source Sans 3", system-ui, sans-serif;
-  transform: translateX(-50%);
 }
 
 .home-hero-overlay h1 {
   margin: 0;
   color: #f4e7a6 !important;
   font-family: inherit;
-  font-size: 2rem;
+  font-size: clamp(1.65rem, 2.2vw, 2rem);
   font-weight: 400;
   line-height: 1.02;
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
@@ -560,10 +561,11 @@ a:hover {
   max-width: none;
   margin: 0;
   color: #e6ddd0 !important;
-  font-size: 15px;
-  line-height: 1.35;
+  font-size: clamp(0.94rem, 1.15vw, 1rem);
+  line-height: 1.48;
   text-align: left;
   text-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
+  text-wrap: pretty;
 }
 
 .home-hero-overlay .home-intro-highlight {
@@ -864,14 +866,21 @@ a:hover {
     grid-template-columns: 1fr;
   }
 
+  .home-hero {
+    display: grid;
+    background: rgba(255, 255, 255, 0.03);
+  }
+
+  .home-hero-media::after {
+    background:
+      linear-gradient(180deg, rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.46) 100%);
+  }
+
   .home-hero-overlay {
-    top: 30%;
-    left: 50%;
-    bottom: auto;
-    width: auto;
-    max-width: none;
-    padding: 0.85rem;
-    transform: translateX(-50%);
+    position: static;
+    width: 100%;
+    padding: 1rem 1rem 1.15rem;
+    background: rgba(0, 0, 0, 0.82);
   }
 
   .person-card {
@@ -893,7 +902,7 @@ a:hover {
     text-align: left;
   }
 
-  .home-hero h1 {
+  .home-hero-overlay h1 {
     font-size: 1.45rem;
   }
 
@@ -901,9 +910,9 @@ a:hover {
     font-size: 0.9rem;
   }
 
-  .home-intro {
-    font-size: 15px;
-    line-height: 1.35;
+  .home-hero-overlay .home-intro {
+    font-size: 0.98rem;
+    line-height: 1.52;
   }
 
   .profile-links,

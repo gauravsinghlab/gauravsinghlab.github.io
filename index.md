@@ -6,7 +6,9 @@ description: Research group website for organelle biology, biosensors, and quant
 
 <section class="content-flow">
   <section class="home-hero" aria-label="Research image highlight">
-    <img src="{{ site.data.homepage.hero.image | relative_url }}" alt="{{ site.data.homepage.hero.alt }}">
+    <div class="home-hero-media">
+      <img src="{{ site.data.homepage.hero.image | relative_url }}" alt="{{ site.data.homepage.hero.alt }}">
+    </div>
     <div class="home-hero-overlay">
       <h1>Welcome!</h1>
       <p class="home-intro">We are a new interdisciplinary research group being set up in the Department of Life Sciences at Shiv Nadar Institute of Eminence, Delhi NCR.</p>
