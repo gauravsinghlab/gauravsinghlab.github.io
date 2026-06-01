@@ -233,7 +233,7 @@ a:hover {
 }
 
 .page-hero p {
-  max-width: 720px;
+  max-width: none;
   margin: 0.8rem 0 0;
   color: var(--muted);
 }
@@ -257,7 +257,7 @@ a:hover {
 }
 
 .members-intro p:last-child {
-  max-width: 640px;
+  max-width: none;
   color: var(--ink);
   font-size: 0.98rem;
   line-height: 1.6;
@@ -273,7 +273,7 @@ a:hover {
 }
 
 .page-intro p {
-  max-width: 700px;
+  max-width: none;
   color: #b8c0ca;
   font-family: "Inter", system-ui, sans-serif;
   font-size: 1rem;
@@ -531,7 +531,7 @@ a:hover {
   left: 50%;
   z-index: 1;
   bottom: auto;
-  width: min(54%, 500px);
+  width: min(59.4%, 550px);
   padding: 1rem 1.1rem;
   display: flex;
   flex-direction: column;
@@ -546,7 +546,7 @@ a:hover {
   margin: 0;
   color: #f4e7a6 !important;
   font-family: inherit;
-  font-size: 2rem;
+  font-size: 2.2rem;
   font-weight: 400;
   line-height: 1.02;
   text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
@@ -564,8 +564,8 @@ a:hover {
   max-width: none;
   margin: 0;
   color: #e6ddd0 !important;
-  font-size: 15px;
-  line-height: 1.35;
+  font-size: 16px;
+  line-height: 1.42;
   text-align: left;
   text-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
 }
@@ -761,8 +761,7 @@ a:hover {
 
 .gallery-card img {
   width: 100%;
-  aspect-ratio: 1.25 / 1;
-  object-fit: cover;
+  height: auto;
   border: 1px solid var(--rule);
   border-radius: 2px;
 }
@@ -770,7 +769,8 @@ a:hover {
 .gallery-card figcaption {
   padding: 0.45rem 0 0;
   color: var(--muted);
-  font-size: 0.92rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
 }
 
 .contact-grid {
@@ -907,7 +907,7 @@ a:hover {
   }
 
   .home-hero h1 {
-    font-size: 1.45rem;
+    font-size: 1.6rem;
   }
 
   .home-hero-quote {
@@ -915,8 +915,8 @@ a:hover {
   }
 
   .home-hero-overlay .home-intro {
-    font-size: 15px;
-    line-height: 1.35;
+    font-size: 15.5px;
+    line-height: 1.4;
   }
 
   .profile-links,

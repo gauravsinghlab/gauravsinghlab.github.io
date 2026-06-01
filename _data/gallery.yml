@@ -1,3 +1,17 @@
 - image: /images/home/yeast-heterogeneity.png
   alt: Yeast heterogeneity microscopy image
-  caption: Yeast heterogeneity and phenotypic variation.
+  caption: >-
+    The image shows mitochondrial networks in yeast cells (Saccharomyces
+    cerevisiae) grown in different carbon sources and mixed before imaging.
+    Lactate-grown cells (oxidized state) exhibit fragmented mitochondria, while
+    ethanol-grown cells (reduced state) display tubular networks. This study
+    reveals that cellular redox state actively regulates mitochondrial
+    organization, independent of mitochondrial activity.
+
+    Image credits: Gaurav Singh and Aayushee Khanna
+- image: /images/gallery/beating-cardiomyocyte.gif
+  alt: Animated fluorescence image of beating cardiomyocytes
+  caption: "Imaging mitochondrial activity and morphological dynamics in contracting cardiomyocytes. Image credits: Gaurav Singh and Pratul Jain"
+- image: /images/gallery/yeast-mitochondrial-dynamics.gif
+  alt: Time-lapse fluorescence image of focused yeast cells with a scale bar
+  caption: "Time-lapse fluorescence imaging of mitochondrial dynamics in a yeast cell. Image credits: Gaurav Singh and Vineeth Vengayil"
