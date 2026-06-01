@@ -20,7 +20,7 @@
 - `_data/gallery.yml`: gallery image list.
 - `images/brand/`: logo and brand assets.
 - `images/home/`: homepage slideshow assets.
-- `images/raw/`: original TIFF/source assets.
+- `images/raw/`: local original/source assets; new files here are ignored by default.
 - `_data/brand.yml`: current header logo configuration.
 - `_data/homepage.yml`: current homepage slideshow configuration.
 - `tools/preview.py`: lightweight local preview builder/server.
@@ -30,7 +30,7 @@
 - Add member entries only after real people join the group.
 - Keep publication citations in `_data/publications.yml` current as papers move from preprint/submission to publication.
 - Decide whether the homepage image row should show one large image or three equal thumbnails.
-- Confirm whether TIFF files should stay in Git or be converted to web PNG/JPG copies only.
+- Convert raw/source images into web-facing copies under `images/home/`, `images/gallery/`, or `images/brand/` before publishing them.
 - Replace generic methods in `_data/methods.yml` with any more specific instrumentation, model systems, or reporter names once confirmed.
 
 ## Prompt For New Codex Session

@@ -36,7 +36,7 @@ Image organization:
 - Keep the header logo path in `_data/brand.yml`.
 - Keep homepage slideshow images in `_data/homepage.yml`.
 - Use descriptive lowercase hyphenated filenames inside purpose-based folders under `images/`.
-- Treat `images/raw/` as source material, not direct web-facing assets.
+- Treat `images/raw/` as local source material, not direct web-facing assets. New files in this folder are ignored by default; move publishable images into `images/home/`, `images/gallery/`, or `images/brand/`.
 
 ## Preview Locally
 
@@ -79,7 +79,7 @@ Use GitHub as the source of truth. Before switching computers:
 
 ```powershell
 git status
-git add .
+git add path/to/changed-file path/to/changed-image
 git commit -m "Describe current website changes"
 git push
 ```

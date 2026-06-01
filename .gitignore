@@ -11,3 +11,7 @@ vendor/
 
 *.tmp
 *.bak
+
+# Keep source imagery local unless a file is explicitly force-added.
+# Web-facing assets should live in images/home/, images/gallery/, or images/brand/.
+images/raw/*
