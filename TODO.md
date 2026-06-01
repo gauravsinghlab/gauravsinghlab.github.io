@@ -16,7 +16,6 @@
 - `_config.yml`: site title, description, email, profile links, and GitHub Pages URL.
 - `index.md`: homepage content and image row.
 - `assets/css/styles.css`: main visual layout.
-- `_data/research.yml`: homepage/research theme data.
 - `_data/gallery.yml`: gallery image list.
 - `images/brand/`: logo and brand assets.
 - `images/home/`: homepage slideshow assets.
@@ -31,7 +30,7 @@
 - Keep publication citations in `_data/publications.yml` current as papers move from preprint/submission to publication.
 - Decide whether the homepage image row should show one large image or three equal thumbnails.
 - Convert raw/source images into web-facing copies under `images/home/`, `images/gallery/`, or `images/brand/` before publishing them.
-- Replace generic methods in `_data/methods.yml` with any more specific instrumentation, model systems, or reporter names once confirmed.
+- Keep `_data/` limited to structured content that is rendered by a page or layout.
 
 ## Prompt For New Codex Session
 

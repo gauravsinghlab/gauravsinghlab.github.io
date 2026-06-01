@@ -1,9 +1,0 @@
-- tag: Imaging
-  title: Live and Fixed-Cell Microscopy
-  description: Measure organelle morphology, intracellular organization, and dynamic cellular responses across experimental conditions.
-- tag: Molecular
-  title: Biosensors and Perturbation
-  description: Use genetically encoded reporters, molecular tools, and pathway-level perturbations to connect organelle state with cellular function.
-- tag: Computation
-  title: Quantitative Image Analysis
-  description: Build reproducible workflows that extract single-cell and subcellular measurements from microscopy data.

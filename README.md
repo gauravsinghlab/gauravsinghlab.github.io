@@ -17,9 +17,9 @@ Jekyll GitHub Pages website for the Gaurav Singh Lab at SNIoE.
 - `_layouts/default.html`: shared page layout
 - `_layouts/post.html`: news post layout
 - `_data/publications.yml`: editable publications data
-- `_data/research.yml`: editable research themes
-- `_data/methods.yml`: editable methods
 - `_data/gallery.yml`: editable gallery entries
+- `_data/homepage.yml`: homepage hero image path
+- `_data/brand.yml`: brand/logo image paths
 - `_posts/`: news posts
 - `assets/css/styles.css`: site styling
 - `images/brand/`: header logo and brand assets
@@ -30,6 +30,13 @@ Jekyll GitHub Pages website for the Gaurav Singh Lab at SNIoE.
 - `_data/homepage.yml`: homepage slideshow image list
 
 Keep lab text, contact details, member information, and publication records verified before publishing. The homepage hero text currently sits on top of the image in a left-aligned overlay panel.
+
+Content maintenance:
+
+- Edit page-specific prose directly in the matching Markdown file.
+- Edit repeated structured lists in `_data/`, such as publications and gallery entries.
+- Keep `_data/` limited to content that is actually rendered by a page or layout.
+- After content or CSS changes, run `.\preview.ps1` and check the affected page before committing.
 
 Image organization:
 
