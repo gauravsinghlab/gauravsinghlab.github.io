@@ -8,7 +8,7 @@ permalink: /research/
 <section class="page-hero">
   <div class="wrap members-intro page-intro">
     <h1>Research focus</h1>
-    <p>Cellular life is incredibly dynamic. Countless processes occur inside cells every second, yet they often remain invisible simply because we do not yet have the right tools to measure them. As a lab, we are driven to engineer new tools that cut across disciplines and help reveal these hidden processes. Our core expertise lies in designing fluorescent probes and building customized imaging and analysis methods. We then combine these tools with genetics, biochemistry, and cell biology to understand how living cells work. We are currently curious about how cellular organelles, particularly mitochondria, maintain the physical state of their membranes. We ask how changes in membrane physical state affect organelle function, interactions between organelles, and the overall cellular and metabolic state, and which molecular players regulate this process. We use yeast and mammalian cell models to answer these questions, but we are not tied to any single model system. Over time, we hope to extend these ideas and tools to more complex biological systems.</p>
+    <p>We study how mitochondria and other organelles sense, remodel, and adapt their physical state. We combine fluorescent probes, microscopy, genetics, biochemistry, and quantitative image analysis to connect membrane organization with organelle function and cellular metabolism. We use yeast and mammalian cell models to answer these questions, but we are not tied to any single model system. Over time, we hope to extend these ideas and tools to more complex biological systems.</p>
   </div>
 </section>
 
