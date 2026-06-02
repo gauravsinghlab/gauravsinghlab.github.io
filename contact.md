@@ -15,7 +15,12 @@ permalink: /contact/
   <article class="contact-card">
     <h2>Contact Information</h2>
     <ul class="contact-list">
-      <li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li><a class="contact-email" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+      <li>Room No. A321B</li>
+      <li>Tel: +91-120-7170100, Ext-164</li>
+      <li>Department of Life Sciences</li>
+      <li>Shiv Nadar Institution of Eminence, Delhi-NCR</li>
+      <li>Gautam Buddha Nagar - 201314, Uttar Pradesh</li>
       <li><a href="{{ site.scholar_url }}" rel="noreferrer">Google Scholar</a> | <a href="{{ site.orcid_url }}" rel="noreferrer">ORCID</a></li>
     </ul>
   </article>
