@@ -255,6 +255,8 @@ def build() -> None:
     posts = []
     for path in sorted((ROOT / "_posts").glob("*.md"), reverse=True):
         meta, body = split_front_matter(read_text(path))
+        if meta.get("published") is False:
+            continue
         url = post_url(path, meta)
         posts.append(
             {
@@ -266,8 +268,8 @@ def build() -> None:
         )
     site["posts"] = posts
 
-    default_layout = read_text(ROOT / "_layouts" / "default.html")
-    post_layout = read_text(ROOT / "_layouts" / "post.html")
+    _, default_layout = split_front_matter(read_text(ROOT / "_layouts" / "default.html"))
+    _, post_layout = split_front_matter(read_text(ROOT / "_layouts" / "post.html"))
 
     shutil.copytree(ROOT / "assets", OUT / "assets")
     images = ROOT / "images"
