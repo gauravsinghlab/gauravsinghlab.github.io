@@ -484,6 +484,36 @@ a:hover {
   text-transform: uppercase;
 }
 
+.news-post-hero h1 {
+  color: #f1e3a4;
+}
+
+.news-post-content a {
+  color: #fbf4d7;
+  text-decoration: underline;
+  text-decoration-color: rgba(244, 231, 166, 0.75);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.16em;
+}
+
+.news-post-content a:hover,
+.news-post-content a:focus-visible {
+  color: #f4e7a6;
+  text-decoration-color: #f4e7a6;
+}
+
+.news-post-content .publication-journal {
+  display: inline;
+  color: #f4e7a6;
+  font-weight: 500;
+}
+
+.news-post-content .news-highlight {
+  padding: 0.8rem 1rem;
+  border-left: 2px solid #f4e7a6;
+  color: #f6f1dd;
+}
+
 .image-row {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

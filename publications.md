@@ -7,7 +7,7 @@ permalink: /publications/
 
 <section class="page-hero">
   <div class="wrap members-intro publications-intro">
-    <h1>Publications (<a href="https://scholar.google.com/citations?user=iq-O6EwAAAAJ&amp;hl=en&amp;authuser=3" rel="noreferrer">Google Scholar</a>, # indicates co-corresponding author)</h1>
+    <h1>Publications (<a href="https://scholar.google.com/citations?user=iq-O6EwAAAAJ&amp;hl=en&amp;authuser=3" rel="noreferrer">Google Scholar</a>, # indicates corresponding author)</h1>
   </div>
 </section>
 
