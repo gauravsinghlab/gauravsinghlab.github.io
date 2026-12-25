@@ -18,7 +18,11 @@ permalink: /news/
       <article class="news-card">
         <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        {% if post.linked_excerpt %}
+        {{ post.excerpt }}
+        {% else %}
         <p>{{ post.excerpt | strip_html | truncate: 220 }}</p>
+        {% endif %}
       </article>
     {% endfor %}
   </div>
