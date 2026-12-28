@@ -36,9 +36,9 @@ permalink: /members/
   </div>
   <div class="people-grid student-grid">
     <article class="person-card pi-card">
-      <img src="{{ '/images/members/Ojaswani.jpg' | relative_url }}" alt="Ojaswani">
+      <img src="{{ '/images/members/Ojaswini.jpg' | relative_url }}" alt="Ojaswini">
       <div>
-        <h3>Ojaswani</h3>
+        <h3>Ojaswini</h3>
         <p>I completed my Bachelor’s in Biotechnology from Banasthali Vidyapith and my Master’s in Biotechnology from The Oxford College of Science, Bengaluru. Before joining the lab, I gained research experience at inStem and IISc, Bengaluru.</p>
         <p>I am interested in understanding how mitochondria regulate cellular metabolism and signalling. Fascinated by everything too small to see with the naked eye, I am on a quest to unravel the unseen mysteries of nature.</p>
         <a href="https://scholar.google.com/citations?user=LF0lnaQAAAAJ&amp;hl=en">Publications</a>
