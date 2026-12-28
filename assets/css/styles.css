@@ -263,7 +263,11 @@ a:hover {
   line-height: 1.5;
 }
 
-.page-intro h1 {
+.page-intro h1,
+.section-accent.research-projects > h2,
+.section-accent .section-heading h2,
+.section-accent .contact-card h2,
+.publications-list .year-heading {
   color: #f1e3a4;
   font-family: "Inter", system-ui, sans-serif;
   font-size: clamp(1.3rem, 2.4vw, 1.7rem);
@@ -330,22 +334,10 @@ a:hover {
   line-height: 1.5;
 }
 
-.section-accent h2,
-.section-accent h3,
-.section-accent .section-heading h2,
-.section-accent .year-heading,
-.section-accent .contact-card h2 {
+.section-accent h3 {
   color: #f4e7a6;
   font-family: inherit;
   font-weight: 400;
-}
-
-.section-accent h2,
-.section-accent .section-heading h2,
-.section-accent .contact-card h2,
-.section-accent .year-heading {
-  font-size: clamp(1.35rem, 2.6vw, 1.85rem);
-  line-height: 1.35;
 }
 
 .section-accent h3 {
@@ -413,10 +405,6 @@ a:hover {
 
 .publications-list {
   color: #d8d0b4;
-}
-
-.publications-list .year-heading {
-  color: #f4e7a6;
 }
 
 .publications-list .publication-card h3,
@@ -699,6 +687,30 @@ a:hover {
   gap: 1rem;
 }
 
+.wrap.investigator-section {
+  padding-bottom: 0;
+}
+
+.investigator-section .pi-card p:last-child {
+  margin-bottom: 0;
+}
+
+.student-grid {
+  gap: 2rem;
+}
+
+.student-grid img {
+  display: block;
+  width: min(150px, 100%);
+  align-self: start;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 30%;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  margin-bottom: 0.65rem;
+}
+
 .person-card {
   display: grid;
   grid-template-columns: 80px minmax(0, 1fr);
@@ -720,6 +732,13 @@ a:hover {
   max-width: none;
   font-size: 0.94rem;
   line-height: 1.58;
+}
+
+@media (min-width: 721px) {
+  .pi-photo + div h3 {
+    margin-top: -0.2em;
+    line-height: 1.15;
+  }
 }
 
 .pi-photo {

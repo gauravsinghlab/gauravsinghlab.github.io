@@ -12,7 +12,7 @@ permalink: /research/
   </div>
 </section>
 
-<section class="wrap content-flow section-accent">
+<section class="wrap content-flow section-accent research-projects">
   <h2>1. How do cells sense and regulate mitochondrial membrane fluidity?</h2>
   <p>The inner mitochondrial membrane is where respiration and energy production happen. For this membrane to work well, it must maintain the right physical state - not too rigid, not too fluid. Our <a href="https://doi.org/10.1073/pnas.2213241120" rel="noreferrer">previous</a> work showed that cells actively regulate the fluidity of this membrane in response to respiratory demand. We now ask how cells sense this membrane state, how they restore it after stress, and which lipids, proteins, and signalling pathways regulate it.</p>
 

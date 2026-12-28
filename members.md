@@ -12,7 +12,7 @@ permalink: /members/
   </div>
 </section>
 
-<section class="wrap section-accent">
+<section class="wrap section-accent investigator-section">
   <div class="section-heading">
     <h2>Principal Investigator</h2>
   </div>
@@ -28,4 +28,29 @@ permalink: /members/
       <p>I was clueless for a couple of years and then moved again, this time into biology. I first worked as a postdoctoral researcher with Dr. Akash Gulyani, exploring fluidity biosensors, and later with Dr. Sunil Laxman at inStem, Bangalore, in a flailing attempt to understand cellular metabolism. Miraculously, I have ended up starting a lab in the Department of Life Sciences at SNIoE, Delhi-NCR. That habit of crossing fields now shapes the lab's identity.</p>
     </div>
   </article>
+</section>
+
+<section class="wrap section-accent">
+  <div class="section-heading">
+    <h2>PhD Students</h2>
+  </div>
+  <div class="people-grid student-grid">
+    <article class="person-card pi-card">
+      <img src="{{ '/images/members/Ojaswani.jpg' | relative_url }}" alt="Ojaswani">
+      <div>
+        <h3>Ojaswani</h3>
+        <p>I completed my Bachelor’s in Biotechnology from Banasthali Vidyapith and my Master’s in Biotechnology from The Oxford College of Science, Bengaluru. Before joining the lab, I gained research experience at inStem and IISc, Bengaluru.</p>
+        <p>I am interested in understanding how mitochondria regulate cellular metabolism and signalling. Fascinated by everything too small to see with the naked eye, I am on a quest to unravel the unseen mysteries of nature.</p>
+        <a href="https://scholar.google.com/citations?user=LF0lnaQAAAAJ&amp;hl=en">Publications</a>
+      </div>
+    </article>
+    <article class="person-card pi-card">
+      <img src="{{ '/images/members/Ajay.webp' | relative_url }}" alt="Ajay">
+      <div>
+        <h3>Ajay</h3>
+        <p>I completed my Bachelor’s and Master’s degrees in Life Sciences from GITAM (Deemed to be University). For my Master’s dissertation, I developed novel liposomal nanoparticles for drug delivery to the brain.</p>
+        <p>My research interests lie in cell biology, organelle dynamics and microscopy. I enjoy exploring new ideas, experimenting with emerging technologies and building new tools for scientific discovery.</p>
+      </div>
+    </article>
+  </div>
 </section>
