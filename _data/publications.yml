@@ -13,7 +13,7 @@
     - title: "Design Principles and Architecture of Cellular Nutrient Signaling"
       authors: "<span class=\"author-highlight\">Singh G</span>, Vaidya K, Laxman S."
       journal: "Annual Review of Genetics"
-      details: "60, in press (2026)."
+      details: "60, 137–166 (2026)."
       url: "https://doi.org/10.1146/annurev-genet-012026-084152"
     - title: "Designing Molecular Rotors for High-resolution STED Imaging of Mitochondria"
       authors: "<span class=\"author-highlight\">Singh G</span>#, Ponuvel P, Dighe R, Sivaraman G, Kumar P, Gulyani A."
@@ -39,24 +39,28 @@
       authors: "Raja SO, Sivaraman G, Biswas S, <span class=\"author-highlight\">Singh G</span>, Kalim F, Kandaswamy P, and Gulyani A."
       journal: "ACS Applied Bio Materials"
       details: "4(5), 4361-4372 (2021)."
+      url: "https://doi.org/10.1021/acsabm.1c00135"
 - year: 2016
   items:
     - title: "Enhancing Exciton Diffusion in Porphyrin Thin Films using Peripheral Carboalkoxy Groups to Influence Molecular Assembly"
       authors: "Kaushal M, Ortiz AL, Kassel JA, Hall N, Lee TD, <span class=\"author-highlight\">Singh G</span>, Walter MG."
       journal: "Journal of Materials Chemistry C"
       details: "4, 5602-5609 (2016)."
+      url: "https://doi.org/10.1039/C6TC01741J"
 - year: 2015
   items:
     - title: "Efficient Intersystem Crossing using Singly Halogenated Carbomethoxyphenyl Porphyrins Measured using Delayed Fluorescence, Chemical Quenching, and Singlet Oxygen Emission"
       authors: "Marin MD, Payerpaj S, Collier GS, Ortiz AL, <span class=\"author-highlight\">Singh G</span>, Jones M, Walter MG."
       journal: "Physical Chemistry Chemical Physics"
       details: "17, 29090-29096 (2015)."
+      url: "https://doi.org/10.1039/C5CP04359J"
 - year: 2014
   items:
     - title: "A Multipulse Time-Resolved Fluorescence Method for Probing Second-Order Recombination Dynamics in Colloidal Quantum Dots"
       authors: "<span class=\"author-highlight\">Singh G</span>, Guericke MA, Song Q, and Jones M."
       journal: "Journal of Physical Chemistry C"
       details: "118, 14692-14702 (2014)."
+      url: "https://doi.org/10.1021/jp5043766"
     - title: "Plasmon Coupling to Multi-Excited States in Colloidal Quantum Dots"
       authors: "<span class=\"author-highlight\">Singh G</span>, Tan R, Castaneda J, Greytak AB, and Jones M."
       journal: "Unpublished"
@@ -67,15 +71,18 @@
       authors: "<span class=\"author-highlight\">Singh G</span>, Choudhary A, Haranath D, Joshi AG, Singh N, Singh S, Pasricha R."
       journal: "Carbon"
       details: "50, 385-394 (2012)."
+      url: "https://doi.org/10.1016/j.carbon.2011.08.050"
 - year: 2011
   items:
     - title: "Structural, Optical and Electrical Properties of Nano-Structured Cd:ZnO Thin Films Prepared via Sol-Gel Derived Spin Coating Method"
       authors: "<span class=\"author-highlight\">Singh G</span>, Srivastava AK, Senthil K, Tawale JS, Deepa M, Yong K."
       journal: "Journal of Nanoengineering and Nanomanufacturing"
       details: "1, 77-83 (2011)."
+      url: "https://doi.org/10.1166/jnan.2011.1005"
 - year: 2009
   items:
     - title: "Excitation of Coherent States: Wave Function Development and Analysis"
       authors: "<span class=\"author-highlight\">Singh G</span>, Choudhary A, Seshadri TR."
       journal: "arXiv:1412.0841 [quant-ph]"
       details: "(2009)."
+      url: "https://arxiv.org/abs/1412.0841"
